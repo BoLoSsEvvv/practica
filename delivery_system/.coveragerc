@@ -1,0 +1,5 @@
+[run]
+# GUI на Tkinter тестировать вручную, в покрытие не считаем
+omit =
+    main_gui.py
+    tests/*

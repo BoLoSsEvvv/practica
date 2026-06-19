@@ -1,0 +1,3 @@
+pytest
+pytest-cov
+# остальное (sqlite3, tkinter, argparse, json, xml, logging) - встроено в Python
