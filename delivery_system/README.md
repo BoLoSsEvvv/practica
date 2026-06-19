@@ -58,14 +58,11 @@ python main_gui.py
 ### CLI-режим
 
 ```bash
-# отчёт за месяц (можно day / week / month)
 python main_cli.py report --period month
 
-# экспорт всех заказов
 python main_cli.py export --file orders_backup.json
 python main_cli.py export --file orders_backup.xml
 
-# импорт заказов
 python main_cli.py import --file orders_new.json
 python main_cli.py import --file orders_new.xml
 ```
@@ -73,23 +70,23 @@ python main_cli.py import --file orders_new.xml
 ## Тесты
 
 ```bash
-pytest                          # просто запустить тесты
-pytest --cov=. --cov-report=term   # с покрытием
+pytest
+pytest --cov=. --cov-report=term
 ```
 
 ## Структура проекта
 
 ```
 delivery_system/
-├── main_cli.py        # CLI (argparse)
-├── main_gui.py        # GUI (Tkinter)
-├── database.py        # работа с SQLite
-├── models.py          # классы Customer, Order, OrderItem
-├── data_export.py     # экспорт/импорт JSON и XML
-├── logger_config.py   # настройка логирования
-├── tests/             # тесты pytest
-├── logs/              # файл логов
-├── data/              # файл базы delivery.db
+├── main_cli.py
+├── main_gui.py
+├── database.py
+├── models.py
+├── data_export.py
+├── logger_config.py
+├── tests/
+├── logs/
+├── data/
 ├── requirements.txt
 └── README.md
 ```
